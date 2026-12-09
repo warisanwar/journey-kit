@@ -1,0 +1,11 @@
+{
+  "name": "journey-kit",
+  "version": "0.1.0",
+  "description": "One journey file in, three ways to show it out: a click-through journey, a 30-second card and a fix list.",
+  "type": "module",
+  "bin": { "journey-kit": "bin/journey-kit.mjs" },
+  "files": ["bin", "kit", "template", "examples", "docs", "skills"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["user-journey", "journey-map", "ux", "prototype", "presentation", "claude-skill", "agent-skills"]
+}

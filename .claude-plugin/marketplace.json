@@ -1,0 +1,11 @@
+{
+  "name": "journey-kit",
+  "owner": { "name": "Waris Anwar" },
+  "plugins": [
+    {
+      "name": "journey-kit",
+      "source": "./",
+      "description": "Turn a product experience into a user journey shown three ways: Walk, Glance and Act."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "journey-kit",
+  "description": "Turn a product experience into a user journey shown three ways: a click-through Walk, a 30-second Glance and an Act fix list.",
+  "version": "0.1.0",
+  "author": { "name": "Waris Anwar" },
+  "license": "MIT",
+  "keywords": ["user-journey", "ux", "journey-map"]
+}
