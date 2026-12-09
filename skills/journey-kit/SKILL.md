@@ -29,7 +29,7 @@ Ask once, default to the smallest that does the job:
 
 ```
 node KIT_REPO/bin/journey-kit.mjs init <folder>            # blank starter
-node KIT_REPO/bin/journey-kit.mjs init <folder> --example commuter   # start from the worked example
+node KIT_REPO/bin/journey-kit.mjs init <folder> --example foodieland   # start from the worked example
 ```
 
 Put the folder next to the work it belongs to. Never write inside `KIT_REPO`.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Journey Kit CLI. No dependencies, Node 18+.
-//   node bin/journey-kit.mjs init <folder> [--example commuter]   new journey: kit + three pages + journey.js
+//   node bin/journey-kit.mjs init <folder> [--example foodieland]   new journey: kit + three pages + journey.js
 //   node bin/journey-kit.mjs update <folder>                       copy the latest kit/ from this repo into a journey
 //   node bin/journey-kit.mjs check <folder>                        check journey.js and its images
 import fs from "node:fs";
@@ -78,4 +78,4 @@ function check(d) {
   process.exit(errs.length ? 1 : 0);
 }
 
-({ init, update, check }[cmd] || (() => { console.log("Usage: journey-kit init <folder> [--example commuter] | update <folder> | check <folder>"); process.exit(cmd ? 1 : 0); }))(dir);
+({ init, update, check }[cmd] || (() => { console.log("Usage: journey-kit init <folder> [--example foodieland] | update <folder> | check <folder>"); process.exit(cmd ? 1 : 0); }))(dir);

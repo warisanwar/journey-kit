@@ -21,7 +21,7 @@ No build step and no dependencies. It's plain HTML, CSS and JavaScript.
 ### Act: the fix list
 ![Act: task and method, the three fixes to make first, and ranked findings with fixes in three sizes and a test each](docs/img/act.png)
 
-*Screenshots are from `examples/commuter`, a made-up journey.*
+*Screenshots are from `examples/foodieland`, a made-up journey.*
 
 > Live demo: _add the link once the example is deployed_
 
@@ -30,13 +30,13 @@ No build step and no dependencies. It's plain HTML, CSS and JavaScript.
 ```bash
 git clone https://github.com/warisanwar/journey-kit
 cd journey-kit
-node bin/journey-kit.mjs init ../my-journey --example commuter
+node bin/journey-kit.mjs init ../my-journey --example foodieland
 cd ../my-journey && python3 -m http.server
 ```
 
 Open `http://localhost:8000` (Walk), `/glance.html` and `/act.html`. Then edit `journey.js`.
 
-Or just open `examples/commuter/index.html` in this repo to see all three.
+Or just open `examples/foodieland/index.html` in this repo to see all three.
 
 ## How it fits together
 
@@ -81,7 +81,7 @@ Then ask: "Make a journey from these screenshots", "Turn this trace into a 30-se
 ## CLI
 
 ```bash
-node bin/journey-kit.mjs init <folder> [--example commuter]   # new journey
+node bin/journey-kit.mjs init <folder> [--example foodieland]   # new journey
 node bin/journey-kit.mjs check <folder>                        # check journey.js and images
 node bin/journey-kit.mjs update <folder>                       # pull the latest kit into a journey
 ```

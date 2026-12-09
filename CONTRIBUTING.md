@@ -9,8 +9,8 @@ Thanks for helping. Good contributions:
 
 Before you open a PR:
 
-1. Open `examples/commuter/index.html`, `glance.html` and `act.html` at desktop and phone widths. No console errors.
-2. Run `node bin/journey-kit.mjs check examples/commuter`.
+1. Open `examples/foodieland/index.html`, `glance.html` and `act.html` at desktop and phone widths. No console errors.
+2. Run `node bin/journey-kit.mjs check examples/foodieland`.
 3. Add a line to `CHANGELOG.md`.
 
 Keep it plain HTML, CSS and JavaScript with no build step and no runtime dependencies.

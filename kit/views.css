@@ -49,6 +49,7 @@ mark{background:linear-gradient(transparent 62%,var(--hi) 62%);color:inherit}
 .shot{border:var(--bw) solid var(--ink);border-radius:8px;overflow:hidden;background:var(--raised);display:flex;flex-direction:column}
 :root[data-look=plain] .shot{border-color:var(--rule)}
 .shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+[data-device=phone] .shot img{aspect-ratio:auto;height:clamp(280px,46vw,440px);object-fit:contain;object-position:center;padding:14px 0;background:var(--raised)}
 .shot .txt{min-height:150px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:6px;font-size:16px}
 .shot .txt b{font:800 20px/1.2 var(--d)}
 .shot .txt li{margin-left:-4px}

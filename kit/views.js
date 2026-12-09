@@ -8,6 +8,7 @@
   const view = root.dataset.view || "glance";
   const T = J.theme || {};
   root.dataset.look = T.look || "notebook";
+  if (J.device === "phone") root.dataset.device = "phone";
   if (T.accent) root.style.setProperty("--accent", T.accent);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const arr = (x) => (Array.isArray(x) ? x : x ? [x] : []);

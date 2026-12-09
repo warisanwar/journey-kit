@@ -1,5 +1,5 @@
 // journey.js: the one file you edit. Walk (index.html), Glance (glance.html) and Act (act.html) all read it.
-// Full field list: docs/journey-js.md in the Journey Kit repo. A filled-in example: examples/commuter/journey.js.
+// Full field list: docs/journey-js.md in the Journey Kit repo. A filled-in example: examples/foodieland/journey.js.
 // feeling.score runs from -2 (very negative) to +2 (very positive).
 window.JOURNEY = {
   title: "Will Sam finish setup?",          // a question the journey answers
