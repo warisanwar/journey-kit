@@ -219,6 +219,7 @@ All optional. Without them, Glance and Act are worked out from the stages (the w
 | `goldens` | `[{ id: "G7", test, expected, result: "pass" \| "fail" \| "partial", note }]` | Act table. Re-run them after the fix ships |
 | `strengths` | `["Shows a preview before writing", …]` | Act. Keeps the fix list fair |
 | `links` | `{ walk: "index.html", glance: "glance.html", act: "act.html" }` | The tabs, if you rename the pages |
+| `credit` | `false` | All three views. Hides the small "Made with Journey Kit" link in the footer (on by default) |
 
 ## Presenting
 

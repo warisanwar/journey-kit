@@ -90,3 +90,5 @@ th{font:600 13px var(--m);background:var(--raised)}
 .toast{font:500 13px var(--m);color:var(--good)}
 @media(max-width:700px){.pair,.cols{grid-template-columns:1fr}.lbls{font-size:10px}.curve{height:140px}.keep{columns:1}.fix{grid-template-columns:1fr}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font:600 12px var(--m);color:var(--muted)}}
+.credit{max-width:1080px;margin:-40px auto 0;padding:0 max(16px,4vw) 32px;font:500 13px var(--m);color:var(--muted)}
+.credit a{color:inherit;text-decoration:none;border-bottom:1px dashed var(--rule)}.credit a:hover{color:var(--ink);border-bottom-color:var(--ink)}

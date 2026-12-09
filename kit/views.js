@@ -40,6 +40,14 @@
     <a href="${esc(L.act)}"${view === "act" ? ' aria-current="page"' : ""}>Act <small>2 min</small></a></nav>`;
   const head = `<header class="top"><h1>${esc(J.title || "Journey")}</h1>${J.lede ? `<p>${esc(J.lede)}</p>` : ""}</header>${tabs()}`;
   const app = document.getElementById("app");
+  // "Made with Journey Kit": a small link back to the kit's home. Turn it off with credit: false in journey.js.
+  const credit = () => {
+    if (J.credit === false || document.querySelector(".credit")) return;
+    const f = document.createElement("footer");
+    f.className = "credit";
+    f.innerHTML = `<a href="https://waris.page/journey-kit" target="_blank" rel="noopener">Made with Journey Kit</a>`;
+    app.after(f);
+  };
 
   // ---------- GLANCE ----------
   function glance() {
@@ -120,7 +128,8 @@
     });
   }
 
-  if (!S.length) { app.innerHTML = head + `<p>No stages in journey.js yet.</p>`; return; }
+  if (!S.length) { app.innerHTML = head + `<p>No stages in journey.js yet.</p>`; credit(); return; }
   document.title = (J.title || "Journey") + (view === "act" ? " · Act" : " · Glance");
   (view === "act" ? act : glance)();
+  credit();
 })();

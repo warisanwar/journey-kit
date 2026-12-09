@@ -479,7 +479,9 @@
   }
 
   // ---------- Nav buttons, help, keys ----------
-  const nav = () => `<div class="nav"><button id="nav-back" type="button">← Back</button><button id="nav-next" type="button">Next →</button><button id="nav-help" type="button">?</button></div>`;
+  // "Made with Journey Kit": a small link back to the kit's home. Turn it off with credit: false in journey.js.
+  const credit = () => D.credit === false ? "" : `<a class="credit" href="https://waris.page/journey-kit" target="_blank" rel="noopener">Made with Journey Kit</a>`;
+  const nav = () => `<div class="nav">${credit()}<button id="nav-back" type="button">← Back</button><button id="nav-next" type="button">Next →</button><button id="nav-help" type="button">?</button></div>`;
   function bindNav() {
     document.getElementById("nav-back").onclick = () => go(idx - 1);
     document.getElementById("nav-next").onclick = () => go(idx + 1);
@@ -499,6 +501,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const k = e.key, f = frames[idx];
+    if (k === "Enter" && e.target.closest && e.target.closest("a")) return;   // let a focused link open
     if (["ArrowRight", " ", "PageDown", "Enter"].includes(k)) { e.preventDefault(); go(idx + 1); }
     else if (["ArrowLeft", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); go(idx - 1); }
     else if (/^[1-9]$/.test(k)) { const st = +k - 1; if (st < N && (f.view === "before" || f.view === "after")) go(firstOf(f.view, st)); }
