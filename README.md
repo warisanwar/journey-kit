@@ -23,7 +23,7 @@ No build step and no dependencies. It's plain HTML, CSS and JavaScript.
 
 *Screenshots are from `examples/foodieland`, a made-up journey.*
 
-> Live demo: _add the link once the example is deployed_
+**Live demo:** [waris.page/journey-kit/examples/foodieland](https://waris.page/journey-kit/examples/foodieland/) (Walk, Glance and Act).
 
 ## Quick start
 
@@ -85,6 +85,12 @@ node bin/journey-kit.mjs init <folder> [--example foodieland]   # new journey
 node bin/journey-kit.mjs check <folder>                        # check journey.js and images
 node bin/journey-kit.mjs update <folder>                       # pull the latest kit into a journey
 ```
+
+## Show what you made
+
+Made a journey with the kit? Add the `journey-kit` topic to your repo (on GitHub: the ⚙ next to **About**, then **Topics**). The community showcase on [waris.page/journey-kit](https://waris.page/journey-kit) picks up public repos with that topic.
+
+Every view has a small "Made with Journey Kit" link in its footer. Set `credit: false` in `journey.js` to hide it.
 
 ## License
 
